@@ -1,0 +1,26 @@
+name: Answer Improvement
+description: Suggest an improvement to an existing answer
+labels: ["enhancement", "content"]
+body:
+  - type: input
+    id: question_id
+    attributes:
+      label: Question ID
+      description: The ID number of the question (e.g., Q42)
+      placeholder: "42"
+    validations:
+      required: true
+  - type: textarea
+    id: current_issue
+    attributes:
+      label: What's wrong with the current answer?
+      description: Is it incorrect, incomplete, outdated, or unclear?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
+      description: How should the answer be improved? Include code examples if relevant.
+    validations:
+      required: true

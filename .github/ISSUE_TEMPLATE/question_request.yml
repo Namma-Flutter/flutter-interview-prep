@@ -1,0 +1,57 @@
+name: New Question Request
+description: Suggest a new interview question to add
+labels: ["new-question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: The interview question you'd like to add.
+      placeholder: "What is the difference between X and Y in Flutter?"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Which category does this question belong to?
+      options:
+        - Dart Basics
+        - Flutter Basics
+        - State Management
+        - Architecture Patterns
+        - Widgets & UI
+        - Navigation & Routing
+        - APIs & Networking
+        - Database & Storage
+        - Testing
+        - Performance & Optimization
+        - Native Integration
+        - Tools & DevOps
+        - Security
+        - General
+        - Important
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Difficulty
+      options:
+        - Easy
+        - Medium
+        - Hard
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: Suggested Answer (optional)
+      description: If you have a draft answer, include it here. Use markdown formatting.
+      placeholder: "The difference between X and Y is..."
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Where did you encounter this question? (interview, study group, etc.)

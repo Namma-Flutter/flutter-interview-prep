@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="flutter-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#02569B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0468D7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <g>
+    <!-- Flutter F logo simplified -->
+    <path fill="url(#flutter-gradient)" d="M18.5 3L7 14.5l3.5 3.5L22 6.5z"/>
+    <path fill="#02569B" opacity="0.85" d="M18.5 15L10.5 23l3.5 3.5 11.5-11.5z"/>
+    <path fill="#0468D7" d="M14 26.5L10.5 23l7-7 3.5 3.5z"/>
+  </g>
+</svg>

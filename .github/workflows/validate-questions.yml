@@ -1,0 +1,22 @@
+name: Validate Questions
+
+on:
+  pull_request:
+    paths:
+      - 'data/questions.json'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validate questions.json
+        run: node scripts/validate-questions.js
